@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/react-pizza-production/static/css/main.67f46cef.css",
+    "main.js": "/react-pizza-production/static/js/main.d930bba4.js",
+    "static/media/image 6 (1).png": "/react-pizza-production/static/media/image 6 (1).9261c85cd1be9db9df05.png",
+    "static/media/image 6 (1)kol.png": "/react-pizza-production/static/media/image 6 (1)kol.9261c85cd1be9db9df05.png",
+    "static/media/image 5(2).png": "/react-pizza-production/static/media/image 5(2).03d46c61f5fe26a69f27.png",
+    "static/media/image 5.png": "/react-pizza-production/static/media/image 5.03d46c61f5fe26a69f27.png",
+    "static/media/image 2 (1).png": "/react-pizza-production/static/media/image 2 (1).fd5427cf47698f39b618.png",
+    "static/media/image 2.png": "/react-pizza-production/static/media/image 2.fd5427cf47698f39b618.png",
+    "static/media/image 7 (1).png": "/react-pizza-production/static/media/image 7 (1).9aa35b51d8cc93e08b15.png",
+    "static/media/image 7.png": "/react-pizza-production/static/media/image 7.9aa35b51d8cc93e08b15.png",
+    "index.html": "/react-pizza-production/index.html",
+    "main.67f46cef.css.map": "/react-pizza-production/static/css/main.67f46cef.css.map",
+    "main.d930bba4.js.map": "/react-pizza-production/static/js/main.d930bba4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.67f46cef.css",
+    "static/js/main.d930bba4.js"
+  ]
+}
